@@ -1,0 +1,138 @@
+/*CSS for the Login Page */
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginForm,
+.registerForm {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+}
+
+.form-wrapped {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.loginForm input[type="text"],
+.loginForm input[type="password"]  {
+  padding: 10px;
+  font-size: 1.1em;
+  border: 1px solid #999;
+  border-radius: 3px;
+}
+
+.loginForm button,
+.registerForm button {
+  padding: 10px;
+  font-size: 1.1em;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.loginForm button:hover,
+.registerForm button:hover {
+  background-color: royalblue;
+}
+
+/*CSS for the Register Page */
+
+h4 {
+    text-align: center;
+}
+
+.registerSection {
+  width: 100%;
+}
+
+.registerForm {
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.formField {
+  padding: 10px;
+  margin-bottom: 20px;
+  width: 300px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.formSubmit {
+  padding: 10px;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  width: 150px;
+  text-align: center;
+  background: #111827;
+  color: #fff;
+  margin-top: 5px;
+}
+
+.formSubmit:hover {
+  background-color: royalblue;
+}
+
+input::placeholder {
+  color: rgb(165, 160, 160);
+  font-size: 1.2em;
+}
+
+
+/*CSS for Register-Success*/
+.success-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.success-box {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+}
+
+.success-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: #1f2937;
+}
+
+.success-box p {
+  color: #4b5563;
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
+
+.success-box .btn {
+  display: inline-block;
+  background: #111827;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.success-box .btn:hover {
+  background-color: royalblue;
+}

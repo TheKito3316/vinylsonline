@@ -1,0 +1,72 @@
+/* Footer CSS */
+footer {
+    color: #EDEDED;
+    background: linear-gradient(
+    180deg,
+    #111827 0%,
+    #0A0A12 100%
+  );
+  border-top: 1px solid rgba(255, 0, 127, 0.15);
+  padding: 40px 0;
+}
+
+/* CSS for Social Media Icons in Footer */
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 0 8px;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-size: 18px;
+}
+
+.social-icons .btn:hover {
+    transform: translateY(-3px);
+    background: #ff004c;
+}
+
+.btn.facebook {
+    background-color: #3b5998;
+}
+.btn.facebook:hover {
+    background-color: #2d4373;
+}
+
+.btn.insta {
+    background: radial-gradient(circle at 30% 30%, #fdc830, #f37335, #c32aa3, #5851db);
+}
+.btn.insta:hover {
+    background: radial-gradient(circle at 30% 30%, #f8b400, #f05a28, #a81d6e, #3e279d);
+}
+
+.btn.twitter {
+    background-color: #1da1f2;
+}
+.btn.twitter:hover {
+    background-color: #0d8de0;
+}
+
+.btn.youtube {
+    background-color: #FF0000;
+}
+.btn.youtube:hover {
+    background-color: #de0505;
+}
+
+.btn.gglemaps {
+    background-color:  #4285F4  ;
+}
+.btn.gglemaps:hover {
+    background-color: #E94335 ;
+}

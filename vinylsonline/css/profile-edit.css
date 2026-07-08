@@ -1,0 +1,77 @@
+/* Profile Page Layout */
+.profile-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: #111827;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Upload Form Card */
+.upload-card {
+    background: #111827;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Inputs */
+.upload-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.upload-card input,
+.upload-card button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #222;
+}
+
+.upload-card input {
+    background: #0f172a;
+    color: #ededed;
+}
+
+.upload-card button {
+    background: #ff2e88;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.upload-card button:hover {
+    background: #e02075;
+}
+
+/* Section Titles */
+.profile-container h2,
+.profile-container h1 {
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+
+/*Edit Album Cover*/
+.edit-cover {
+  display: block;
+  margin: 15px auto;
+  width: 180px;
+  max-width: 100%;
+  border-radius: 8px;
+}

@@ -1,0 +1,40 @@
+/* About Page Styling */
+
+.about-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+/* Headings */
+.about-container h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  margin-top: 60px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+
+/* Accent underline */
+.about-container h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff2e88;
+  margin-top: 10px;
+}
+
+
+/* Paragraphs */
+.about-container p {
+  font-size: 1.05rem;
+  color: #d1d5db;
+  margin-bottom: 30px;
+}

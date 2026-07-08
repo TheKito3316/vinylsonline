@@ -1,0 +1,192 @@
+.site-header {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.site-footer {
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+
+/* Site Banner CSS */
+.site-banner {
+    position: relative;
+    width: 100%;
+    height: 500px; 
+    overflow: hidden;
+}
+
+.picture-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: translateY(-350px);
+}
+
+
+/* Site Navbar CSS */
+.site-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+
+input::placeholder {
+  color: rgb(165, 160, 160);
+  font-size: 1.2em;
+}
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar-left,
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-left a,
+.navbar-right a {
+    margin-left: 20px;
+    color: #EDEDED;
+    text-decoration: none;
+}
+
+.navbar-left a:hover,
+.navbar-right a:hover {
+    color: #cf4711;
+    text-decoration: underline;
+}
+
+
+/*Site Logo CSS*/
+.site-logo {
+    height: 65px;
+    width: auto;
+    margin-right: 20px;
+}
+
+
+/*Site Search Bar CSS*/
+.navbar-search {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-search input {
+    width: 400px;
+    padding: 6px 10px;
+}
+
+
+/* Navbar Avatar CSS*/
+.avatar-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.avatar-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/*Search Form CSS*/
+.search-form {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 20px;
+    padding: 4px 8px;
+}
+
+.search-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 6px;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.search-btn i {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+.search-btn:hover i {
+    color: #cf4711;
+}
+
+
+
+@media (max-width: 992px) {
+
+    .site-banner {
+        display: none;
+    }
+
+    .site-navbar {
+        position: relative;
+        background: linear-gradient(90deg, #111, #1c1c1c);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    .navbar-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar-search {
+        width: 100%;
+    }
+
+    .navbar-search form {
+        width: 100%;
+    }
+
+    .navbar-search input {
+        width: 100%;
+    }
+
+    .navbar-left,
+    .navbar-right {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
